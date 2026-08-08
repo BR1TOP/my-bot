@@ -311,4 +311,4 @@ client.on('messageCreate', async message => {
     }
 });
 
-client.login('MTM4NjM2NDcxMTIyNjA0ODY0Mg.GYNJ85.xGxzgNAb-PW91NFFdSwLwr39Mcyof4CenOkoKk');
+client.login('');
